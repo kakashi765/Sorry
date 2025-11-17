@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm So Sorry 😔</title>
+    <!-- Tailwind CSS load kar rahe hain -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fonts load kar rahe hain -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        /* Headings ke liye Playfair Display aur body ke liye Inter font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fdf2f8; /* Soft rose background */
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair+Display', serif;
+        }
+
+        /* -- Animation Keyframes -- */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes pulse-soft {
+            0%, 100% {
+                opacity: 0.9;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.02);
+            }
+        }
+
+        /* -- Animation Utility Classes -- */
+        .animate-fade-in-up {
+            opacity: 0; /* Start hidden */
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .animate-fade-in {
+            opacity: 0; /* Start hidden */
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .animate-pulse-soft {
+            /* We apply delay-700 in the class list */
+            animation: pulse-soft 3s infinite ease-in-out;
+        }
+        
+        /* -- Delays -- */
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-500 { animation-delay: 0.5s; }
+        .delay-700 { animation-delay: 0.7s; }
+        .delay-1000 { animation-delay: 1s; }
+    </style>
+</head>
+<body class="bg-rose-50 text-gray-800 antialiased">
+
+    <!-- Main Content Container -->
+    <div class="container mx-auto max-w-2xl p-6 py-12">
+
+        <!-- Card: Added 'animate-fade-in-up' -->
+        <div class="bg-white rounded-xl shadow-2xl p-8 md:p-12 animate-fade-in-up">
+            
+            <!-- Header: Added 'animate-fade-in' with delay -->
+            <header class="text-center mb-8 animate-fade-in delay-200">
+                <!-- 
+                  IMPORTANT: [Her Name] ki jagah apni girlfriend ka naam likho.
+                -->
+                <h1 class="text-4xl md:text-5xl font-bold text-rose-800">
+                    I'm So Sorry, [Tanuu] 💔
+                </h1>
+            </header>
+
+            <!-- Image Wrapper: Added 'animate-fade-in' with delay -->
+            <div class="mb-8 animate-fade-in delay-300">
+                <!-- Image: Added transition and hover:scale effect -->
+                <img src="https://placehold.co/800x400/fecdd3/9f1239?text=I+Miss+Your+Smile...+%😔" 
+                     alt="A heartfelt message"
+                     class="w-full h-auto object-cover rounded-lg shadow-md transition-transform duration-500 ease-in-out hover:scale-105"
+                     onerror="this.src='https://placehold.co/800x400/fecdd3/9f1239?text=I+Miss+Your+Smile...'">
+            </div>
+
+            <!-- Apology Letter: Added 'animate-fade-in' with delay -->
+            <section class="prose prose-lg max-w-none text-gray-700 animate-fade-in delay-500">
+                <!-- 
+                  *********************************************************
+                  YEH SABSE IMPORTANT PART HAI. 
+                  Aapko yeh section apne dil se, apne shabdon mein likhna hai. 
+                  Sach-sach likhna.
+                  *********************************************************
+                -->
+                <p class="text-xl">My dearest love, ❤️</p>
+                <p>
+                    Main yeh likh raha hoon kyunki main aapse face-to-face keh nahi paa raha, aur main chahta hoon aap jaano ki main kitna deeply sorry feel kar raha hoon. 😥
+                </p>
+                <p>
+                    Maine jo kaha woh bahut galat tha, socha nahi tha maine. 😔 Woh bilkul bhi woh nahi hai jo main aapke baare mein feel karta hoon. Main [apna emotion likho - e.g., frustrated tha, stressed tha, socha nahi] aur maine gusse mein aake aap par nikaal diya. Yeh koi bahana nahi hai, aur aap isse kahin behtar deserve karte ho.
+                </p>
+                <p>
+                    Yeh soch kar ki maine aapko hurt kiya hai, mera dil toot raha hai. 💔 Aap meri life ki sabse [adjective likho - e.g., caring, wonderful, pyaari] insaan ho, aur main kabhi bhi aapko dukh nahi dena chahta.
+                </p>
+                <p>
+                    Main apne kahe hue shabd waapas nahi le sakta, lekin main promise karta hoon ki main aapke liye ek behtar partner aur behtar insaan banne ki poori koshish karunga. 🙏
+                </p>
+
+                <!-- A List of Things You Love -->
+                <h2 class="text-3xl text-rose-700 mt-10 mb-4">Kya cheezein mujhe pasand hain... 🥰</h2>
+                <p>Maine negative hokar bahut galat kiya, kyunki main toh bas yeh sochta rehta hoon ki aap kitne amazing ho. ✨ Mujhe pasand hai:</p>
+                <!-- 
+                  IMPORTANT: Yeh examples badlo. Asli cheezein likho jo aapko unke baare mein pasand hain.
+                -->
+                <ul class="list-disc pl-5 space-y-2 text-rose-900">
+                    <li>Jis tarah aap mere faltu jokes par hanste ho. 😂</li>
+                    <li>Jab aap [Unka Passion] ke baare mein baat karte ho toh aapki aankhein kaise chamak jaati hain. 🤩</li>
+                    <li>Aapki kindness jo aap sabko dikhate ho. 💖</li>
+                    <li>Humari shaant raatein, bas ek saath. 🌙</li>
+                    <li>[Yahaan ek aur personal cheez likho]. 😊</li>
+                </ul>
+
+                <!-- Your Promise -->
+                <h2 class="text-3xl text-rose-700 mt-10 mb-4">Mera Promise Aapse 🤞</h2>
+                <!-- 
+                  IMPORTANT: Yeh vaade apne banao. Aap *asli* mein kya karoge?
+                -->
+                <p>Aaj se, main promise karta hoon ki:</p>
+                <ul class="list-disc pl-5 space-y-2 text-rose-900">
+                    <li>Bolne se pehle sochunga aur apne shabdon ka dhyan rakhunga. 🗣️</li>
+                    <li>Apni feelings ko behtar tareeke se communicate karunga, gussa nahi karunga. 💬</li>
+                    <li>Aapko hamesha woh pyaar aur respect dunga jo aap deserve karte ho. 👑</li>
+                    <li>Aapke kaabil insaan banne ki koshish kabhi nahi chhodunga. 💪</li>
+                </ul>
+
+                <!-- Final Plea: Added 'animate-fade-in', 'delay-700', and 'animate-pulse-soft' -->
+                <h2 class="text-4xl text-center text-rose-800 mt-12 animate-fade-in delay-700 animate-pulse-soft">
+                    Please mujhe maaf kar do? 🙏
+                </h2>
+                <!-- Signature: Added 'animate-fade-in' with long delay -->
+                <p class="text-2xl text-center mt-4 animate-fade-in delay-1000">
+                    With all my love, 💖<br>
+                    [Kakashi]
+                </p>
+
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-8 text-rose-400">
+            <p>Yeh sirf aapke liye banaya hai. 💌</p>
+        </footer>
+    </div>
+</body>
+</html>
+
+
